@@ -1,0 +1,97 @@
+#banners{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 780px;
+    margin: 10em 0;
+}
+
+.ban1{
+    width: 50%;
+    position: relative;
+}
+
+.star1{
+    position: absolute;
+    top: 9.4rem;
+    left: 8rem;
+    width: 4rem;
+    height: 4rem;
+}
+
+.star2{
+    position: absolute;
+    top: 5rem;
+    right: 7.6rem;
+    width: 4rem;
+    height: 4rem;
+}
+
+.star3{
+    position: absolute;
+    bottom: 23rem;
+    left: 11rem;
+    width: 4rem;
+    height: 4rem;
+}
+
+.star4{
+    position: absolute;
+    bottom: 14rem;
+    right: 4.5rem;
+    width: 4rem;
+    height: 4rem;
+}
+
+.ban_img{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ban2{
+    width: 50%;
+    height: inherit;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    background: linear-gradient(1.32deg, #E0C340, #DFC23E, #E1C441, #E3C743, #E4C542, #E6C744, #E7C845, #E5C643, #E6C945, #E3C743, #E9CA48, #EDCE49, #F0D44C, #F4D84F, #F6DA52, #F7DB53, #F9DD55, #F9DF56, #FAE157, #F9DF56);
+    
+}
+
+.ban_sub{
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 42em;
+}
+
+.ban_sub1 h1{
+    width: 100%;    
+}
+
+.ban_sub2 p{
+    color: #231300;
+    font-weight: 500;
+    font-size: 36.04px;
+    line-height: 52.32px;
+    letter-spacing: -2%;
+}
+
+.ban_date{
+    font-size: 36.04px;
+    font-weight: bolder;
+    line-height: 52.32px;
+    letter-spacing: 2%;
+}
+
+.ban_sub3 p:nth-child(2){
+    font-weight: 400;
+    font-size: 36.04px;
+    line-height: 52.32px;
+    letter-spacing: -2%;
+}
+

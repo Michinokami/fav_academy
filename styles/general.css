@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "poppins";
+    box-sizing: border-box;
+}
+
+ h1{
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 90px;
+    text-transform: uppercase;
+}
+
+button{
+    font-family: "poppins";
+    background-color: #000000;
+    color: #FEFEFE;
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border: none;
+}

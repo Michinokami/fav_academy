@@ -1,0 +1,88 @@
+#new_arrival{
+    width: fit-content;
+    margin: 70px auto;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+.NA_title{
+    width: fit-content;
+}
+
+.NA_tlt{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 900;
+    color: black;
+    font-size: 3em;
+    line-height: 50px;
+    letter-spacing: 6%;
+    text-transform: capitalize;
+}
+
+.product_card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5em;
+}
+
+.pc_contain{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.pc_img_container{
+    width: 400px;
+    height: auto;
+}
+
+.pc_img{
+    width: 100%;
+    height: 100%;
+
+}
+
+.pctxt_container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+}
+
+.pc_txt{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    gap: 7px;
+    text-transform: capitalize;
+}
+
+.pc_txt1{
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 50px;
+    letter-spacing: -2px;
+}
+
+.pc_txt2{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 50px;
+    letter-spacing: -2px;
+    color: #7F7F7F;
+}
+
+.pc_arrow{
+    font-size: 30px;
+    font-weight: lighter;
+    color: #7F7F7F;
+
+}
